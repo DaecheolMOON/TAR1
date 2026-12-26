@@ -1,8 +1,8 @@
 # TAR1 chromosome-end study reproduction
 
-Analysis code for **Organization of telomere-associated repeat 1 at human chromosome ends and its association with telomere length and cell proliferation**, by Daecheol Moon and Hwajin Lee.
+Analysis code for **Organization of telomere-associated repeat 1 at human chromosome ends and its association with telomere length and cell proliferation**.
 
-The scripts in `src/tar1_reproduction/` run each analysis with explicit input and output paths. The two [notebooks](notebooks/) guide readers through those scripts and their results. The package follows the task-oriented structure of [TelTools](https://github.com/ktan8/teltools/tree/26b66f80eb6ab6db914b477347667f6fc46e1028), which documents stand-alone Python scripts with small example inputs and command-line instructions. The reference repository's [file tree](https://api.github.com/repos/ktan8/teltools/git/trees/26b66f80eb6ab6db914b477347667f6fc46e1028?recursive=1) contains zero notebooks.
+The scripts in `src/tar1_reproduction/` run each analysis with explicit input and output paths. The two [notebooks](notebooks/) guide readers through those scripts and their results.
 
 ## Install and try a small example
 
@@ -56,6 +56,4 @@ You can run the cancer and fibroblast steps while the wavelet job is running. Ea
 
 Study schematics and final manuscript page layouts are composed separately. The workflows produce analysis panels and their underlying tables.
 
-
-
-See the [analysis map](docs/analysis-map.md) for what was retained from the source notebooks and how to validate the outputs.
+See the [analysis map](docs/analysis-map.md) for expected output counts and checks.

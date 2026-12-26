@@ -7,17 +7,8 @@ import pandas as pd
 from Bio import SeqIO
 from Levenshtein import distance
 
+from .core import MOTIFS as PROTOTYPES
 
-# The Figure 5 notebook uses a 46-nt 29-like prototype even though its label
-# and Supplementary Methods S6 describe 48 nt. Preserve the actual literal
-# here to reproduce the supplied Figure 5 analysis. Blood, cancer and
-# chromosome-assembly analyses use the separate 48-nt S13 prototype.
-PROTOTYPES = (
-    "gcacgcccgcctgctggcagctggggacactgctgggccctcttgctccaacagtagtggc",
-    "agcgcgggggtggcgcggtgcacgcgcagagacacgtccccggcgg",
-    "ggcgcgccgcgccggcgcaggcgcagaga",
-    "ccgctctgtgctgacgagaacgcaactcggccgtcgc",
-)
 FEATURE_LABELS = {
     "architecture_fragmentation_index_mean": "Fragmentation index",
     "architecture_compactness_index_mean": "Compactness",

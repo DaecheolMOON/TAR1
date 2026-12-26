@@ -6,7 +6,7 @@ The read-based analyses use the study's extracted `tar1_blocks.fa` files. If you
 
 Karimian et al. Telomere Profiling reads are available from the [Dryad data record](https://doi.org/10.5061/dryad.dz08kps5d). Schmidt et al. Telo-seq runs are available under [NCBI BioProject PRJNA1040425](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1040425), SRA study SRP472177. Match the sample names and run accessions to the study manifest. Keep the different basecalls from each flow cell separate.
 
-The wrapper uses the Python TelSize command in the public repository. The following pinned checkout fixes the source version used by these instructions. The original notebook did not record a Git commit.
+The read-screening wrapper uses the Python TelSize command from the pinned `teltools` checkout below.
 
 ```bash
 mkdir -p build
