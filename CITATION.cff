@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these workflows, please cite the associated study and this software."
+title: "TAR1 chromosome-end study reproduction workflows"
+type: software
+version: 0.1.0
+authors:
+  - family-names: Moon
+    given-names: Daecheol
+    orcid: "https://orcid.org/0009-0003-3980-6124"
+  - family-names: Lee
+    given-names: Hwajin
+    orcid: "https://orcid.org/0000-0001-6322-3808"

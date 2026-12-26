@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tar1-reproduction"
+version = "0.1.0"
+description = "Reproduction workflows for the TAR1 chromosome-end study"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+  {name = "Daecheol Moon"},
+  {name = "Hwajin Lee"},
+]
+dependencies = [
+  "numpy>=1.24,<3",
+  "pandas>=1.5,<3",
+  "scipy>=1.10,<2",
+  "matplotlib>=3.7,<4",
+  "Levenshtein>=0.25,<1",
+  "PyWavelets>=1.4,<2",
+  "biopython>=1.81,<2",
+]
+
+[project.optional-dependencies]
+notebooks = ["jupyterlab>=4,<5", "ipykernel>=6,<7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+tar1_reproduction = ["data/*.csv", "data/*.tsv", "data/*.hmm", "data/*.md"]
